@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Kendi Muhasebem</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 -apple-system, "SF Pro Text", system-ui, sans-serif;
+         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 1.8em; letter-spacing: -0.01em; }
+  h2 { font-size: 1.2em; margin-top: 1.8em; }
+  a { color: #b07a2a; }
+  ul { padding-left: 1.2em; }
+  strong { font-weight: 600; }
+  footer { margin-top: 3em; font-size: 0.85em; opacity: 0.6; }
+</style>
+</head>
+<body>
+<h1>Gizlilik Politikası — Kendi Muhasebem</h1>
+<p><strong>Son güncelleme:</strong> 19 Aralık 2026 <strong>Veri sorumlusu:</strong> Harun Ünal · E-posta: harununal@icloud.com</p>
+<p>Bu politika, Kendi Muhasebem iOS uygulamasının (&quot;Uygulama&quot;) kişisel verilerle ilgili tüm davranışını açıklar. Türkiye&#x27;de yayınlanan uygulama, 6698 sayılı Kişisel Verilerin Korunması Kanunu&#x27;na (&quot;KVKK&quot;) ve Apple&#x27;ın App Store kurallarına uygun olarak hazırlanmıştır.</p>
+<h2>Özet (tek paragraf)</h2>
+<p>Uygulama bir <strong>yerel muhasebe defteridir</strong>. Kayıtlarını kendi cihazında tutar; bir hesap açman gerekmez, e-posta/telefon/konum/kişi listesi istemez. Reklam yoktur, analiz yoktur, izleme yoktur. Verilerin hiçbir sunucuda toplanmaz. Yalnızca iki durumda dış bağlantı kurulur: (1) döviz/altın kurlarını indirmek, (2) iki telefonu eşleştirdiğinde doğrudan cihazdan cihaza aktarım.</p>
+<h2>1. Uygulama hangi verileri işler?</h2>
+<p>Tümü <strong>yalnızca senin cihazında</strong> saklanır:</p>
+<ul>
+<li>Gelir/gider kayıtların, tutarlar, tarihler, notlar</li>
+<li>Fatura tanımların ve ödeme geçmişin</li>
+<li>Borç/alacak kayıtların ve kişi adları (senin yazdığın isimler)</li>
+<li>Kategoriler, bütçeler, profil adı (isteğe bağlı)</li>
+</ul>
+<p>Bu veriler için <strong>hiçbir sunucuya yükleme yapılmaz</strong>. Uygulamayı silmen hâlinde veriler cihazdan silinir; istersen <strong>Ayarlar → Yedek al</strong> ile JSON dosyası olarak kendine saklayabilirsin.</p>
+<h2>2. iCloud</h2>
+<p>Uygulama, Apple&#x27;ın iCloud/CloudKit altyapısını kullanarak verilerini <strong>yalnızca senin kendi iCloud hesabında</strong> senkron tutar. Bu veriler Apple&#x27;ın şartlarına tabidir ve geliştirici bu verilere erişemez. iCloud&#x27;da veri tutulmasını istemiyorsan cihaz ayarlarından bu uygulamanın iCloud erişimini kapatabilirsin; uygulama yerel olarak çalışmaya devam eder.</p>
+<h2>3. Tek dış istek: kurlar</h2>
+<p>Döviz ve altın kurunu güncellemek için <code>finans.truncgil.com</code> adresinden herkese açık piyasa verisi indirilir. Bu istek:</p>
+<ul>
+<li><strong>Anahtar/kimlik bilgisi içermez</strong>, hesap gerektirmez,</li>
+<li>Kişisel veri, cihaz kimliği veya kayıt bilgisi <strong>göndermez</strong> (yalnızca düz bir GET isteği),</li>
+<li>Yalnızca kur verisini getirir.</li>
+</ul>
+<p>Bu özellik <strong>Ayarlar → Para birimleri → Kurları otomatik güncelle</strong> ile kapatılabilir; kapalıyken hiçbir ağ isteği yapılmaz, kurları elle girebilirsin.</p>
+<h2>4. Telefon eşleştirme</h2>
+<p>İki telefonu eşleştirdiğinde (Ayarlar → Telefon eşleştir), kayıtlar iki cihaz arasında <strong>doğrudan</strong> aktarılır (Apple MultipeerConnectivity). Arada sunucu yoktur, veri hiçbir yere yüklenmez. Bağlantı şifrelidir ve yalnızca aynı eşleştirme kodunu paylaşan iki cihaz arasında kurulur. Eşleştirmeyi istediğin an kaldırabilirsin.</p>
+<h2>5. Kamera izni</h2>
+<p>Kamera <strong>yalnızca</strong> diğer telefonun eşleştirme QR kodunu okutmak için kullanılır. Görüntü kaydedilmez, saklanmaz, hiçbir yere gönderilmez. Kameraya izin vermezsen bu adımı 6 haneli kodu elle yazarak geçebilirsin.</p>
+<h2>6. Satın alma (Pro)</h2>
+<p>Pro, Apple üzerinden yapılan <strong>tek seferlik</strong> satın almadır (abonelik değildir, otomatik yenileme yoktur). Ödeme bilgilerin Apple tarafından işlenir; geliştirici kart bilgisi görmez ve saklamaz. Satın alımlarını &quot;Satın alımları geri yükle&quot; ile geri getirebilirsin.</p>
+<h2>7. Toplanmayan veriler</h2>
+<p>Uygulama şunları <strong>toplamaz</strong>: ad-soyad, e-posta, telefon numarası, adres, konum, kişi listesi, fotoğraflar, sağlık verisi, reklam kimliği (IDFA), kullanım analitiği, çökme raporları.</p>
+<h2>8. Üçüncü taraflarla paylaşım</h2>
+<p>Kişisel verilerin hiçbir üçüncü tarafla <strong>paylaşılmaz, satılmaz, kiralanmaz</strong>. Apple&#x27;ın iCloud/App Store altyapısı dışında bir hizmet kullanılmaz.</p>
+<h2>9. Haklarının kullanımı (KVKK m.11)</h2>
+<p>KVKK kapsamında; verilerinin işlenip işlenmediğini öğrenme, düzeltilmesini/silinmesini isteme ve işlemeye itiraz etme haklarına sahipsin. Veriler cihazında olduğu için <strong>silme ve düzeltme doğrudan uygulama içinden</strong> yapılır: kayıtları sil, <strong>Ayarlar → Verileri sil ve baştan başla</strong> ile tüm veriyi kaldır, ya da yedek dosyasını cihazdan sil. Başka talepler için yukarıdaki e-posta adresine yazabilirsin.</p>
+<h2>10. Çocuklar</h2>
+<p>Uygulama 13 yaş altındaki çocuklara yönelik değildir ve bilerek çocuklardan veri toplamaz.</p>
+<h2>11. Değişiklikler</h2>
+<p>Bu politika güncellenirse bu sayfada yayımlanır, &quot;Son güncelleme&quot; tarihi değişir. Önemli değişikliklerde uygulama içinde bilgilendirme yapılır.</p>
+<h2>12. İletişim</h2>
+<p>Harun Ünal · harununal@icloud.com</p>
+<footer>Kendi Muhasebem · harununal@icloud.com</footer>
+</body>
+</html>
